@@ -1,97 +1,22 @@
 <!DOCTYPE html>
-<html lang="fr">
-<head>
-<meta charset="utf-8">
-<title>Ma bibliothèque de jeux</title>
-<meta name="claude:search" content="Bibliothèque de jeux 16-bit originaux en français : ville ouverte, plateforme, tir, combat, foot, course, aventure et RPG de capture. Se joue au clavier, à la manette ou au doigt sur téléphone, sans rien installer.">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rubik:wght@400;600;800&display=swap">
+<html lang="fr"><head><meta charset="utf-8"><title>Mes dossiers</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&family=Figtree:wght@400;600&display=swap">
 <style>
-:root{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:#3b2a78;color:#fff;font:16px/1.5 Rubik,system-ui,sans-serif;overflow-x:clip}
-h1{font:400 clamp(20px,4.6vw,40px)/1.25 "Press Start 2P",monospace;margin:0}
-h2{font:800 24px/1.1 Rubik,sans-serif;margin:0 0 6px}
-p{margin:0}
-a:focus-visible,button:focus-visible{outline:4px solid #ffd23f;outline-offset:3px}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-</style>
-</head>
-<body>
-<style>
-header{padding:clamp(24px,5vw,56px) clamp(16px,5vw,64px) 24px;display:grid;gap:12px}
-header p{font-size:17px;max-width:60ch}
-</style>
-<header><h1>Ma bibliothèque</h1><p>Choisis un jeu et joue. Clavier, manette ou doigts sur le téléphone, tout marche.</p></header>
-<style>
-main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
-.jeu{display:flex;flex-direction:column;border:0;color:inherit;font:inherit;text-align:left;padding:0 0 24px;cursor:pointer;text-decoration:none}
-.jeu img{width:100%;aspect-ratio:16/9;object-fit:cover;image-rendering:pixelated;display:block;background:#0003}
-.jeu div{padding:20px 24px 16px;flex:1}
-.jeu span{margin:0 24px;padding:12px 20px;min-height:48px;border-radius:8px;background:#fff;color:#241a4d;font-weight:800;align-self:flex-start;transition:transform .12s}
-.jeu:hover span{transform:translateY(-3px)}
-#e{background:#b8431f}#r{background:#0b6e7f}#c{background:#6b2f8f}#m{background:#17705a}#o{background:#b32463}#h{background:#8a4b12}
-</style>
-<main>
-<a class="jeu" id="maree" href="maree.html"><img loading="lazy" src="maree.png" alt="La Dernière Marée"><div><h2>La Dernière Marée</h2><p>Grande aventure. Une épée de corail, des donjons et une mer qui monte et descend.</p></div><span>Jouer</span></a>
-<a class="jeu" id="ruelle" href="ruelle.html"><img loading="lazy" src="ruelle.png" alt="Les Cuistots de la Rue Basse"><div><h2>Les Cuistots de la Rue Basse</h2><p>Baston d'arcade. Quatre cuisiniers contre le Baron Friture.</p></div><span>Jouer</span></a>
-<a class="jeu" id="boulon" href="boulon.html"><img loading="lazy" src="boulon.png" alt="Loutre et Boulon"><div><h2>Loutre et Boulon</h2><p>Plateforme en 3D. Une loutre ingénieure et son robot boîte à outils.</p></div><span>Jouer</span></a>
-<a class="jeu" id="glisse" href="glisse.html"><img loading="lazy" src="glisse.png" alt="Raies Volantes"><div><h2>Raies Volantes</h2><p>Course en 3D. Figures, courants et raies géantes au-dessus des canyons.</p></div><span>Jouer</span></a>
-<a class="jeu" id="b" href="banville.html"><img src="banville.png" alt="Rémy court dans les rues de Banville"><div><h2>Banville : la chasse au relou</h2><p>Ville ouverte. Rémy, modo en bleu, court après un troll. Voitures, missions, gadgets et poursuites.</p></div><span>Jouer</span></a>
-<a class="jeu" id="e" href="ecureuil.html"><img src="ecureuil.png" alt="Noisette l'écureuil dans la forêt"><div><h2>Noisette</h2><p>Plateforme. Cours, plane avec ta queue et reprends les glands d'or au Roi Crapaud.</p></div><span>Jouer</span></a>
-<a class="jeu" id="r" href="robot.html"><img src="robot.png" alt="Le robot Volta dans l'usine"><div><h2>Volta</h2><p>Action et tir. Bats les gardiens de l'usine dans l'ordre que tu veux et récupère leurs armes.</p></div><span>Jouer</span></a>
-<a class="jeu" id="c" href="creatures.html"><img src="creatures.png" alt="Combat entre deux Lueurs"><div><h2>Les Lueurs d'Astrelle</h2><p>RPG de capture. Une île à explorer, des créatures toutes capturables et des gardiens coriaces.</p></div><span>Jouer</span></a>
-<a class="jeu" id="m" href="mangrove.html"><img src="mangrove.png" alt="Rainette la grenouille dans la mangrove"><div><h2>Mission Mangrove</h2><p>Tir et explosions. Une grenouille en ciré contre les machines qui assèchent son marais. Version courte, la suite arrive.</p></div><span>Jouer</span></a>
-<a class="jeu" id="o" href="cosmos.html"><img src="cosmos.png" alt="Mireille dans une station spatiale envahie"><div><h2>Cosmo Nettoyage</h2><p>Tir et explosions. Une femme de ménage de l'espace contre des champignons bavards. 8 niveaux.</p></div><span>Jouer</span></a>
-<a class="jeu" id="h" href="minuit.html"><img src="minuit.png" alt="Barnabé le blaireau face aux jouets mécaniques"><div><h2>Minuit Pétant</h2><p>Tir et explosions. Un blaireau horloger contre des jouets devenus fous. 8 niveaux.</p></div><span>Jouer</span></a>
-<a class="jeu" id="hotel" href="hotel.html"><img loading="lazy" src="hotel.png" alt="Grand Hôtel Gloup"><div><h2>Grand Hôtel Gloup</h2><p>Tir à la première personne. Odette nettoie un hôtel géant envahi de gelées.</p></div><span>Jouer</span></a>
-<a class="jeu" id="phalene" href="phalene.html"><img loading="lazy" src="phalene.png" alt="Phalène"><div><h2>Phalène</h2><p>Justicière de la nuit. Balance-toi, plane et rends la lumière à la ville.</p></div><span>Jouer</span></a>
-<a class="jeu" id="cumula" href="cumula.html"><img loading="lazy" src="cumula.png" alt="Cumula, tempête en ville"><div><h2>Cumula, tempête en ville</h2><p>Super-héroïne. Vole où tu veux et déchaîne la météo.</p></div><span>Jouer</span></a>
-<a class="jeu" id="silex" href="silex.html"><img loading="lazy" src="silex.png" alt="Mamie Silex"><div><h2>Mamie Silex</h2><p>Préhistoire. Une mamie féroce, une lance et un bébé mammouth.</p></div><span>Jouer</span></a>
-<a class="jeu" id="perle" href="perle.html"><img loading="lazy" src="perle.png" alt="Perle la Fossoyeuse"><div><h2>Perle la Fossoyeuse</h2><p>Frissons et rigolade. Une pelle, six outils et des squelettes musiciens.</p></div><span>Jouer</span></a>
-<a class="jeu" id="vitrail" href="vitrail.html"><img loading="lazy" src="vitrail.png" alt="Le Serment de Verre"><div><h2>Le Serment de Verre</h2><p>Aventure gothique. Change la couleur de ta lance pour ouvrir la cathédrale.</p></div><span>Jouer</span></a>
-<a class="jeu" id="bobine" href="bobine.html"><img loading="lazy" src="bobine.png" alt="Bobine et le Théâtre des Songes"><div><h2>Bobine et le Théâtre des Songes</h2><p>Dessin animé. Un panda roux tailleur et ses costumes à pouvoirs.</p></div><span>Jouer</span></a>
-<a class="jeu" id="plop" href="plop.html"><img loading="lazy" src="plop.png" alt="Plop !"><div><h2>Plop !</h2><p>Plateforme. Un cube de gelée qui rebondit, colle et se coupe en deux.</p></div><span>Jouer</span></a>
-<a class="jeu" id="cogne" href="cogne.html"><img loading="lazy" src="cogne.png" alt="Cogne-Club"><div><h2>Cogne-Club</h2><p>Combat. Huit bagarreurs, des coups spéciaux et un tournoi.</p></div><span>Jouer</span></a>
-<a class="jeu" id="ballon" href="ballon.html"><img loading="lazy" src="ballon.png" alt="Ballon Bolide"><div><h2>Ballon Bolide</h2><p>Foot à cinq. Douze équipes, des terrains piégés et des tirs spéciaux.</p></div><span>Jouer</span></a>
-<a class="jeu" id="potager" href="potager.html"><img loading="lazy" src="potager.png" alt="Turbo Potager"><div><h2>Turbo Potager</h2><p>Course. Des légumes au volant de brouettes, avec dérapages et objets.</p></div><span>Jouer</span></a>
-<a class="jeu" id="theiere" href="theiere.html"><img loading="lazy" src="theiere.png" alt="Escadrille Théière"><div><h2>Escadrille Théière</h2><p>Tir en avion. Une théière volante contre l'Empereur Percolateur.</p></div><span>Jouer</span></a>
-</main>
-<style>
-footer{padding:32px clamp(16px,5vw,64px) 48px;background:#241a4d;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
-footer b{display:block}
-kbd{font:600 14px Rubik,sans-serif;background:#fff;color:#241a4d;border-radius:5px;padding:2px 7px}
-</style>
-<footer>
-<p><b>Se déplacer</b><kbd>Flèches</kbd> ou <kbd>ZQSD</kbd></p>
-<p><b>Sauter, valider</b><kbd>Espace</kbd></p>
-<p><b>Courir, tirer, annuler</b><kbd>Maj</kbd> ou <kbd>X</kbd></p>
-<p><b>Dash, grenade</b><kbd>C</kbd></p>
-<p><b>Pause, menu</b><kbd>Entrée</kbd> ou <kbd>P</kbd></p>
-<p><b>Couper le son</b><kbd>M</kbd></p>
-<p><b>Sur téléphone</b>Les boutons s'affichent tout seuls. Tourne l'écran pour voir plus grand.</p>
-</footer>
-<style>
-#b{background:#1d56b8}
-#hotel{background:#7a1f3d}#phalene{background:#4a3a1c}#cumula{background:#0f6f8c}#silex{background:#8c4a1f}#perle{background:#4b2a6b}#vitrail{background:#8a1c4a}#bobine{background:#a8432a}#plop{background:#c02a5e}#cogne{background:#1f4fa3}#ballon{background:#1d6b2f}#potager{background:#55701a}#theiere{background:#24557a}
-#maree{background:#0e6a73}#ruelle{background:#a33a16}#boulon{background:#7a5a12}#glisse{background:#3b3fa0}
-#play{position:fixed;inset:0;width:100%;height:100%;border:0;background:#17102b;z-index:9}
-</style>
-<script>
-{
-  // Chaque jeu s'ouvre dans la page ; son bouton Quitter ramène ici.
-  let frame = null, from = null;
-  const close = () => { if (!frame) return; frame.remove(); frame = null; document.body.style.overflow = ''; from.focus(); };
-  document.querySelectorAll('.jeu').forEach(a => a.addEventListener('click', e => {
-    if (e.ctrlKey || e.metaKey) return;
-    e.preventDefault(); from = a;
-    frame = document.createElement('iframe'); frame.id = 'play'; frame.title = a.querySelector('h2').textContent;
-    frame.allow = 'autoplay; fullscreen; gamepad'; frame.src = a.getAttribute('href');
-    frame.onload = () => frame && frame.contentWindow.focus();
-    document.body.append(frame); document.body.style.overflow = 'hidden';
-  }));
-  addEventListener('message', e => { if (frame && e.source === frame.contentWindow && e.data === 's16-quit') close(); });
-}
-</script>
-</body>
-</html>
+*{box-sizing:border-box;min-width:0}body{margin:0;background:#e9edf2;color:#15171b;font:18px/1.45 Figtree,system-ui,sans-serif}
+header{padding:clamp(28px,7vw,64px) clamp(16px,5vw,64px) 22px}h1{font:700 clamp(38px,9vw,64px)/1 "Chakra Petch",sans-serif;margin:0 0 8px}p{margin:0}
+nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:34px 22px;padding:14px clamp(16px,5vw,64px) 64px}
+nav a{position:relative;display:grid;align-content:end;min-height:190px;margin-top:22px;border-radius:4px 14px 14px 14px;padding:22px;text-decoration:none;background:var(--c);color:var(--t);transition:transform .15s}
+nav a::before{content:"";position:absolute;left:0;top:-22px;width:44%;height:24px;border-radius:12px 12px 0 0;background:inherit}
+nav a:hover{transform:translateY(-4px)}a:focus-visible{outline:4px solid #15171b;outline-offset:4px}
+nav b{font:700 34px/1.1 "Chakra Petch",sans-serif}nav span{position:absolute;right:20px;top:18px;font-weight:600}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body><header><h1>Mes dossiers</h1><p>Un seul lien, tout est rangé ici.</p><a class="va" style="display:inline;min-height:0;padding:0;margin:0;background:none" href="#projets">Voir mes projets</a></header><nav><a href="pro/" style="--c:#ffcf1a;--t:#15171b"><span>26 outils</span><b>Pro</b>Réseau, caméras, UniFi, alarme, chantier</a><a href="gadgets/" style="--c:#0e6a73;--t:#fff"><span>37 outils</span><b>Gadgets</b>Les outils de tous les jours</a><a href="jeux/" style="--c:#4a35a0;--t:#fff"><span>23 jeux</span><b>Jeux</b>Toute la bibliothèque</a><a href="magie/" style="--c:#c4261d;--t:#fff"><span>6 tours</span><b>Magie</b>Le Cabinet des pensées</a></nav><style>
+#projets{background:#fffdf5;max-width:900px;margin:0 auto 64px;padding:34px clamp(20px,6vw,56px) 44px;box-shadow:0 3px 18px #0002;background-image:repeating-linear-gradient(transparent 0 35px,#cfe0ee 35px 36px);line-height:36px}
+#projets h2{font:700 36px/36px "Chakra Petch",sans-serif;margin:0 0 36px}#projets h3{font:700 22px/36px "Chakra Petch",sans-serif;margin:36px 0 0}
+#projets ul{list-style:none;margin:0;padding:0}#projets li{padding-left:36px;position:relative}#projets li::before{position:absolute;left:4px;font-weight:700;content:"✓";color:#1c8a45}
+#projets .e li::before{content:"→";color:#0a58d0}#projets .i li::before{content:"○";color:#8a5a00}
+.va{display:inline-block;margin-top:14px;font-weight:600;color:inherit}
+</style><section id="projets"><h2>Mes projets</h2>
+<h3>Terminé</h3><ul><li>Bibliothèque de 23 jeux</li><li>Tours de magie avec mode d’emploi</li><li>Boîte à gadgets de tous les jours</li><li>Outils de technicien : câbles, réseau, caméras, alarme</li><li>Un seul lien, tout rangé en dossiers</li></ul>
+<h3>À faire ensuite</h3><ul class="e"><li>Essayer les outils sur un vrai chantier</li><li>Corriger ce qui bloque dans les jeux</li><li>Mission Mangrove en version complète</li></ul>
+<h3>Idées</h3><ul class="i"><li>Devis et factures</li><li>Stock du camion</li><li>Suivi des clients et des garanties</li><li>Plan de site avec caméras et bornes</li><li>Carte de visite avec QR code</li></ul></section></body></html>
