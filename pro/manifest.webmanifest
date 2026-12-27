@@ -1,0 +1,1 @@
+{"name": "Outils de technicien", "short_name": "Pro", "lang": "fr", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#ffcf1a", "theme_color": "#ffcf1a", "icons": [{"src": "icone.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}, {"src": "icone.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]}
