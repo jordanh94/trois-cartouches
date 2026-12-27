@@ -1,0 +1,1 @@
+{"name": "Ma boîte à gadgets", "short_name": "Gadgets", "lang": "fr", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#07363b", "theme_color": "#07363b", "icons": [{"src": "icone.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}, {"src": "icone.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}]}
