@@ -2,8 +2,8 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<title>Trois cartouches</title>
-<meta name="claude:search" content="Mini-console rétro en français avec trois jeux 16-bit originaux : un jeu de plateforme avec un écureuil, un jeu d'action et de tir avec un robot, et un RPG de capture de créatures. Se joue au clavier, à la manette ou au doigt sur téléphone.">
+<title>Ma bibliothèque de jeux</title>
+<meta name="claude:search" content="Bibliothèque de sept jeux 16-bit originaux en français : ville ouverte, plateforme avec un écureuil, action avec un robot, RPG de capture, et trois jeux de tir (grenouille, nettoyeuse spatiale, blaireau horloger). Se joue au clavier, à la manette ou au doigt sur téléphone.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rubik:wght@400;600;800&display=swap">
 <style>
@@ -22,20 +22,24 @@ a:focus-visible,button:focus-visible{outline:4px solid #ffd23f;outline-offset:3p
 header{padding:clamp(24px,5vw,56px) clamp(16px,5vw,64px) 24px;display:grid;gap:12px}
 header p{font-size:17px;max-width:60ch}
 </style>
-<header><h1>Trois cartouches</h1><p>Choisis un jeu et joue. Clavier, manette ou doigts sur le téléphone, tout marche.</p></header>
+<header><h1>Ma bibliothèque</h1><p>Choisis un jeu et joue. Clavier, manette ou doigts sur le téléphone, tout marche.</p></header>
 <style>
-main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
 .jeu{display:flex;flex-direction:column;border:0;color:inherit;font:inherit;text-align:left;padding:0 0 24px;cursor:pointer;text-decoration:none}
 .jeu img{width:100%;aspect-ratio:16/9;object-fit:cover;image-rendering:pixelated;display:block;background:#0003}
 .jeu div{padding:20px 24px 16px;flex:1}
 .jeu span{margin:0 24px;padding:12px 20px;min-height:48px;border-radius:8px;background:#fff;color:#241a4d;font-weight:800;align-self:flex-start;transition:transform .12s}
 .jeu:hover span{transform:translateY(-3px)}
-#e{background:#b8431f}#r{background:#0b6e7f}#c{background:#6b2f8f}
+#e{background:#b8431f}#r{background:#0b6e7f}#c{background:#6b2f8f}#m{background:#17705a}#o{background:#b32463}#h{background:#8a4b12}
 </style>
 <main>
+<a class="jeu" id="b" href="banville.html"><img src="banville.png" alt="Rémy court dans les rues de Banville"><div><h2>Banville : la chasse au relou</h2><p>Ville ouverte. Rémy, modo en bleu, court après un troll. Voitures, missions, gadgets et poursuites.</p></div><span>Jouer</span></a>
 <a class="jeu" id="e" href="ecureuil.html"><img src="ecureuil.png" alt="Noisette l'écureuil dans la forêt"><div><h2>Noisette</h2><p>Plateforme. Cours, plane avec ta queue et reprends les glands d'or au Roi Crapaud.</p></div><span>Jouer</span></a>
 <a class="jeu" id="r" href="robot.html"><img src="robot.png" alt="Le robot Volta dans l'usine"><div><h2>Volta</h2><p>Action et tir. Bats les gardiens de l'usine dans l'ordre que tu veux et récupère leurs armes.</p></div><span>Jouer</span></a>
 <a class="jeu" id="c" href="creatures.html"><img src="creatures.png" alt="Combat entre deux Lueurs"><div><h2>Les Lueurs d'Astrelle</h2><p>RPG de capture. Une île à explorer, des créatures toutes capturables et des gardiens coriaces.</p></div><span>Jouer</span></a>
+<a class="jeu" id="m" href="mangrove.html"><img src="mangrove.png" alt="Rainette la grenouille dans la mangrove"><div><h2>Mission Mangrove</h2><p>Tir et explosions. Une grenouille en ciré contre les machines qui assèchent son marais. Version courte, la suite arrive.</p></div><span>Jouer</span></a>
+<a class="jeu" id="o" href="cosmos.html"><img src="cosmos.png" alt="Mireille dans une station spatiale envahie"><div><h2>Cosmo Nettoyage</h2><p>Tir et explosions. Une femme de ménage de l'espace contre des champignons bavards. 8 niveaux.</p></div><span>Jouer</span></a>
+<a class="jeu" id="h" href="minuit.html"><img src="minuit.png" alt="Barnabé le blaireau face aux jouets mécaniques"><div><h2>Minuit Pétant</h2><p>Tir et explosions. Un blaireau horloger contre des jouets devenus fous. 8 niveaux.</p></div><span>Jouer</span></a>
 </main>
 <style>
 footer{padding:32px clamp(16px,5vw,64px) 48px;background:#241a4d;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
@@ -46,12 +50,13 @@ kbd{font:600 14px Rubik,sans-serif;background:#fff;color:#241a4d;border-radius:5
 <p><b>Se déplacer</b><kbd>Flèches</kbd> ou <kbd>ZQSD</kbd></p>
 <p><b>Sauter, valider</b><kbd>Espace</kbd></p>
 <p><b>Courir, tirer, annuler</b><kbd>Maj</kbd> ou <kbd>X</kbd></p>
-<p><b>Dash, action spéciale</b><kbd>C</kbd></p>
+<p><b>Dash, grenade</b><kbd>C</kbd></p>
 <p><b>Pause, menu</b><kbd>Entrée</kbd> ou <kbd>P</kbd></p>
 <p><b>Couper le son</b><kbd>M</kbd></p>
 <p><b>Sur téléphone</b>Les boutons s'affichent tout seuls. Tourne l'écran pour voir plus grand.</p>
 </footer>
 <style>
+#b{background:#1d56b8}
 #play{position:fixed;inset:0;width:100%;height:100%;border:0;background:#17102b;z-index:9}
 </style>
 <script>
