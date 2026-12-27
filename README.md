@@ -1,11 +1,7 @@
 # Ma bibliothèque de jeux
 
-Sept jeux 16-bit originaux, jouables dans le navigateur sur PC et téléphone :
+Des jeux 16-bit originaux, jouables dans le navigateur sur PC et téléphone.
 
-- **Banville** : ville ouverte
-- **Noisette** : plateforme
-- **Volta** : action et tir
-- **Les Lueurs d'Astrelle** : RPG de capture
-- **Mission Mangrove**, **Cosmo Nettoyage**, **Minuit Pétant** : tir et explosions
+https://jordanh94.github.io/trois-cartouches/
 
 Police : Press Start 2P (licence OFL).

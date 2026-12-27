@@ -137,7 +137,7 @@ const MUS={
 /* ---------- État ---------- */
 let st='title',stage=0,cam=0,shake=0,tick=0,P,shots=[],foes=[],fx=[],pops=[],boss=null,god=false,sel=0,shopSel=0,pauseSel=0,msg='',msgT=0,cp=null,lives=3,wpn=0,ammo=[0,28,28,28,28],fade=0,endT=0,winT=0,introT=0,gainW=0,overT=0;
 const fresh=()=>({done:[0,0,0,0],bolts:0,maxE:16,pow:0,kits:1,fort:0,seen:0});
-let save=Object.assign(fresh(),S16.load()||{});const doSave=()=>S16.save(save);
+S16.id='volta';let save=Object.assign(fresh(),S16.load()||{});const doSave=()=>S16.save(save);
 const setSt=s=>{st=s;fade=12;if(s==='title')S16.music(MUS.title);if(s==='map'||s==='shop')S16.music(MUS.title);if(s==='end'){S16.music(MUS.end);endT=0;}};
 const has=w=>w===0||save.done[w-1];
 function newP(x,y){return{x,y,vx:0,vy:0,w:12,h:18,dir:1,e:save.maxE,gr:false,coy:0,buf:0,inv:60,dash:0,dcd:0,air:1,wall:0,lock:0,ch:0,cd:0,an:0,safe:[x,y],dead:0,dx:x-14,dy:y-26,rec:0,mv:null};}
